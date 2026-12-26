@@ -1,0 +1,25 @@
+[project]
+name = "cbe40455-process-operations-gamspy"
+version = "0.1.0"
+description = "GAMSPy translations of the CBE 40455 Process Operations notebooks"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { file = "LICENSE" }
+dependencies = ["gamspy>=1.31"]
+
+[dependency-groups]
+dev = ["pytest", "pytest-xdist", "ruff"]
+oracle = ["pyomo>=6.8", "cvxpy", "pulp>=4", "scipy", "pandas", "matplotlib"]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "NPY"]
+ignore = ["B905"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

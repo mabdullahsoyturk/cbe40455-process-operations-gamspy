@@ -1,0 +1,426 @@
+{
+ "models/02_01_campus_sir.py": {
+  "source": "notebooks/02.01-Campus-SIR-modeling.ipynb",
+  "kind": "executed",
+  "note": "The search of the notebook was run with tighter stopping tolerances.",
+  "rtol": 1e-05,
+  "expected": {
+   "lag_0": {
+    "sum_of_squares": 12706.357059245696,
+    "beta": 0.24400146331683792,
+    "I0": 24.55483552346159,
+    "R0": 1.9520117065347034
+   },
+   "lag_1": {
+    "sum_of_squares": 10961.43638575071,
+    "beta": 0.27677475989234784,
+    "I0": 15.662123871776503,
+    "R0": 2.2141980791387827
+   },
+   "lag_2": {
+    "sum_of_squares": 8785.516043944393,
+    "beta": 0.3266063154107362,
+    "I0": 7.761875839105291,
+    "R0": 2.6128505232858896
+   },
+   "lag_3": {
+    "sum_of_squares": 3581.9097637877603,
+    "beta": 0.46640163111975785,
+    "I0": 0.9703852978182649,
+    "R0": 3.731213048958063
+   }
+  }
+ },
+ "models/02_02_campus_seir.py": {
+  "source": "notebooks/02.02-Campus-SEIR-modeling.ipynb",
+  "kind": "derived",
+  "note": "The simplex search of the notebook stops at beta = 5.28, before the minimum, and its absolute integration tolerance of 1e-6 is larger than the optimal I0. The reference minimises the residuals of the notebook's model with scipy.optimize.least_squares over beta and log(I0), with tighter integration tolerances.",
+  "rtol": 0.0001,
+  "atol": 1e-09,
+  "expected": {
+   "lag_0": {
+    "sum_of_squares": 362.7487286016187,
+    "beta": 9.455491179113384,
+    "I0": 3.4398890331248335e-08,
+    "R0": 75.64392943290707
+   },
+   "lag_1": {
+    "sum_of_squares": 110.3866029545066,
+    "beta": 0.5616614785492607,
+    "I0": 3.862234900739386,
+    "R0": 4.493291828394086
+   },
+   "lag_2": {
+    "sum_of_squares": 104.37496376697564,
+    "beta": 0.47992396920274816,
+    "I0": 5.4229480443030935,
+    "R0": 3.8393917536219853
+   },
+   "lag_3": {
+    "sum_of_squares": 2.864981542859751,
+    "beta": 1.0924022458569524,
+    "I0": 0.7110432272961057,
+    "R0": 8.73921796685562
+   }
+  }
+ },
+ "models/07_03_option_pricing.py": {
+  "source": "notebooks/07.03-Binomial-Model-for-Pricing-Options.ipynb",
+  "kind": "executed",
+  "note": "Drift and volatility are the numbers printed in the notebook. The stock price is not printed; it was set to the strike price on both sides.",
+  "expected": {
+   "european_call": 1.7890939,
+   "european_put": 1.3424493,
+   "american_put": 1.3783642
+  }
+ },
+ "models/07_04_fixed_cash_flow.py": {
+  "source": "notebooks/07.04-Real-Options.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 67590.238
+  }
+ },
+ "models/07_04_simplico_gold_mine.py": {
+  "source": "notebooks/07.04-Real-Options.ipynb",
+  "kind": "executed",
+  "expected": {
+   "lease": 24.074547,
+   "enhanced": 27.021683,
+   "with_option": 24.633143
+  }
+ },
+ "models/07_04_tree_farm.py": {
+  "source": "notebooks/07.04-Real-Options.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 23.133131
+  }
+ },
+ "models/07_05_markowitz.py": {
+  "source": "notebooks/07.05-Portfolio-Optimization.ipynb",
+  "kind": "executed",
+  "note": "The notebook downloads stock prices; its cells were run on the synthetic prices in data/ instead. The cells were adapted to the current cvxpy interface. The exercise has no published solution; it was solved with cvxpy, see oracle/derived.py.",
+  "rtol": 1e-05,
+  "expected": {
+   "targets": [
+    -0.0006067236128068264,
+    -2.0296999895264944e-05,
+    0.0005661296130162965,
+    0.001152556225927858,
+    0.0017389828388394194,
+    0.002325409451750981,
+    0.0029118360646625424,
+    0.0034982626775741034,
+    0.004084689290485666
+   ],
+   "stdev": [
+    0.014720234108238871,
+    0.006339188845640626,
+    0.004751987498750564,
+    0.006347653287372332,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "targets_risk_free": [
+    -0.0006067236128068264,
+    -0.0002767391783021471,
+    5.324525620253222e-05,
+    0.0003832296907072115,
+    0.0007132141252118909,
+    0.0010431985597165704,
+    0.0013731829942212493,
+    0.0017031674287259287,
+    0.002033151863230608
+   ],
+   "stdev_risk_free": [
+    0.013070798682913958,
+    0.006398279185885231,
+    7.50634065781196e-05,
+    0.001900021338996954,
+    0.0037250242802887895,
+    0.0055500301221713885,
+    0.007375036481644474,
+    0.009200042994312931,
+    0.011025049569905798
+   ],
+   "stdev_20_percent": [
+    null,
+    0.00658975110824206,
+    0.004876251672572532,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  }
+ },
+ "models/07_05_maximum_log_return.py": {
+  "source": "notebooks/07.05-Portfolio-Optimization.ipynb",
+  "kind": "executed",
+  "note": "The notebook downloads stock prices; its cells were run on the synthetic prices in data/ instead. With the prices of the notebook the problem was infeasible; here it has a solution.",
+  "rtol": 1e-05,
+  "atol": 1e-05,
+  "expected": {
+   "objective": 0.0010374038767112627,
+   "return": 0.0010531523964203786,
+   "stdev": 0.005612222324376655,
+   "w": [
+    4.787828694839961e-11,
+    0.07470150851030295,
+    1.1119678960475323e-12,
+    7.504740982138283e-13,
+    1.166324871490975e-11,
+    0.08103652783577174,
+    7.645385320050335e-13,
+    0.30808638448052966,
+    0.3236312224197622,
+    0.09089229963053702,
+    0.12165205706044505,
+    4.826451800992184e-13
+   ]
+  }
+ },
+ "models/07_05_minimum_variance.py": {
+  "source": "notebooks/07.05-Portfolio-Optimization.ipynb",
+  "kind": "executed",
+  "note": "The notebook downloads stock prices; its cells were run on the synthetic prices in data/ instead. ipopt with a scaled objective replaces Gurobi. The exercise has no published solution; it was solved with cvxpy, see oracle/derived.py.",
+  "rtol": 1e-05,
+  "atol": 1e-05,
+  "expected": {
+   "minimum_variance": {
+    "w": [
+     -0.009604127905516149,
+     0.2102457817552499,
+     0.009856759464811234,
+     0.08144283285782414,
+     0.016897726634094952,
+     0.0523473455723325,
+     0.08488417156294302,
+     0.1132677089365006,
+     0.3246860877263907,
+     0.10698704071515215,
+     0.013995000034953764,
+     -0.005006327354736732
+    ],
+    "return": 0.15888707693113338,
+    "stdev": 0.07519257861102645
+   },
+   "long_only_20_percent": {
+    "return": 0.15206750366968758,
+    "stdev": 0.07734018893000354,
+    "w": [
+     9.76180457757982e-12,
+     0.19999999999966683,
+     0.015608760168103558,
+     0.08900269854848879,
+     0.021917019561132393,
+     0.06636172797596186,
+     0.10402036831437604,
+     0.14250666678168003,
+     0.19999999999994345,
+     0.12561763479456695,
+     0.023800039878625872,
+     0.011165083967692124
+    ]
+   }
+  }
+ },
+ "models/07_06_mad_simulated_returns.py": {
+  "source": "notebooks/07.06-Portfolio-Optimization-using-Mean-Absolute-Deviation.ipynb",
+  "kind": "derived",
+  "note": "The MathProg model draws random returns in every run and needs glpsol, which was not available. One draw is stored in data/; the same linear program was solved with scipy.optimize.linprog.",
+  "expected": {
+   "objective": 0.0514397258965517,
+   "w": {
+    "AAPL": 0.2827586206896552,
+    "GE": 0.0,
+    "GS": 0.0,
+    "XOM": 0.7172413793103442
+   },
+   "variance": 0.003287353151010699
+  }
+ },
+ "models/07_07_mad_portfolio.py": {
+  "source": "notebooks/07.07-MAD-Portfolio-Optimization.ipynb",
+  "kind": "derived",
+  "note": "The notebook downloads stock prices and needs an old PuLP interface, and the cells of Problem 1 use names that are not defined (symbols, tmap, tsec). The same linear programs were solved with scipy.optimize.linprog on the synthetic prices in data/.",
+  "rtol": 1e-05,
+  "expected": {
+   "objective": 0.0036722449987680013,
+   "w": {
+    "S01": 0.001910672819420199,
+    "S02": 0.23538711554214056,
+    "S03": 0.002998337607865889,
+    "S04": 0.0657301712163485,
+    "S05": 0.0,
+    "S06": 0.05555748648743794,
+    "S07": 0.11627992753498421,
+    "S08": 0.10754980977051184,
+    "S09": 0.2990267589710151,
+    "S10": 0.0967125222508601,
+    "S11": 0.011377087328718784,
+    "S12": 0.007470110470696658
+   },
+   "smallest_mad": 0.0036722449987680013,
+   "dominating_return": 0.0005543563978923853
+  }
+ },
+ "models/07_08_exercise_limited_loss.py": {
+  "source": "notebooks/07.08-Log-Optimal-Growth-and-the-Kelly-Criterion.ipynb",
+  "kind": "derived",
+  "note": "Exercise without a published solution. Root of the condition on the 5% quantile with scipy.",
+  "expected": {
+   "alpha": 0.14197620739095815,
+   "growth": 0.01840678628891862
+  }
+ },
+ "models/07_08_kelly_criterion.py": {
+  "source": "notebooks/07.08-Log-Optimal-Growth-and-the-Kelly-Criterion.ipynb",
+  "kind": "executed",
+  "note": "The notebook evaluates the closed-form solution. The bet with other odds uses its formula (p(b+1)-1)/b with values chosen for this port.",
+  "expected": {
+   "alpha": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.02036734693877551,
+    0.06110204081632653,
+    0.10183673469387755,
+    0.14257142857142857,
+    0.1833061224489796,
+    0.2240408163265306,
+    0.26477551020408163,
+    0.30551020408163265,
+    0.3462448979591837,
+    0.3869795918367347,
+    0.4277142857142857,
+    0.46844897959183673,
+    0.5091836734693878,
+    0.5499183673469388,
+    0.5906530612244898,
+    0.6313877551020408,
+    0.6721224489795918,
+    0.7128571428571429,
+    0.7535918367346939,
+    0.7943265306122449,
+    0.8350612244897959,
+    0.8757959183673469,
+    0.916530612244898,
+    0.957265306122449,
+    0.998
+   ],
+   "growth": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.00020742875328816704,
+    0.0018678929940114976,
+    0.0051943603078273975,
+    0.010198020086061868,
+    0.016895941430384212,
+    0.02531143167603253,
+    0.03547454367109641,
+    0.04742276065425266,
+    0.061201900236188295,
+    0.07686729664124495,
+    0.09448534581187015,
+    0.11413553579645966,
+    0.1359131427589253,
+    0.1599328644921933,
+    0.18633381312464506,
+    0.21528654372898473,
+    0.24700325008500035,
+    0.281753114526498,
+    0.3198865203879678,
+    0.36187559944342196,
+    0.4083877494911957,
+    0.4604345694234934,
+    0.5197287328012445,
+    0.5898332637898073,
+    0.6852399254477132
+   ],
+   "alpha_odds_2": 0.10000000000000009
+  }
+ },
+ "models/07_08_volatility_pumping.py": {
+  "source": "notebooks/07.08-Log-Optimal-Growth-and-the-Kelly-Criterion.ipynb",
+  "kind": "executed",
+  "note": "The output stored in the notebook is 0.5, but its code gives 0.68.",
+  "rtol": 1e-05,
+  "expected": {
+   "alpha": 0.6799129054758843,
+   "objective": 0.004754053095518986
+  }
+ },
+ "models/07_09_log_optimal_portfolios.py": {
+  "source": "notebooks/07.09-Log-Optimal-Portfolios.ipynb",
+  "kind": "derived",
+  "note": "Closed forms of the notebook for the even bet and the stock (its value 0.667 for the volatility of the portfolio is sqrt(mu - rf) / sigma, but it should be (mu - rf) / sigma = 0.133). The wheel is only plotted in the notebook; solved with scipy (SLSQP) and in closed form for the first sector.",
+  "expected": {
+   "even_bet": {
+    "growth": 0.00011250421912973284,
+    "w": 0.014999999999999902
+   },
+   "wheel": {
+    "growth": 0.06757751801802732,
+    "growth_first_sector": 0.05889151782819174,
+    "w_first_sector": 0.25
+   },
+   "stock_and_bond": {
+    "growth": 0.04888888888888889,
+    "w": 0.4444444444444445,
+    "sigma": 0.13333333333333333
+   }
+  }
+ }
+}
